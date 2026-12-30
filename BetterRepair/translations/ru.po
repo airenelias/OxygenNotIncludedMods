@@ -1,0 +1,128 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: Tollifer\n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Application: Oxygen Not IncludedPOT Version: 2.0\n"
+"X-Generator: Poedit 3.9\n"
+
+#. BetterRepair.STRINGS.CHORES.PRECONDITIONS.ABOVE_THRESHOLD
+msgctxt "BetterRepair.STRINGS.CHORES.PRECONDITIONS.ABOVE_THRESHOLD"
+msgid "Above repair threshold"
+msgstr "Выше порога ремонта"
+
+#. BetterRepair.STRINGS.UI.CHORE.BUILDING.TITLE
+msgctxt "BetterRepair.STRINGS.UI.CHORE.BUILDING.TITLE"
+msgid "Building"
+msgstr "Строение"
+
+#. BetterRepair.STRINGS.UI.CHORE.BUILDING.TOOLTIP
+msgctxt "BetterRepair.STRINGS.UI.CHORE.BUILDING.TOOLTIP"
+msgid "Duplicants with set Building errand can do Repair"
+msgstr "Дубликанты могут выполнять ремонт по поручению «Строение»"
+
+#. BetterRepair.STRINGS.UI.CHORE.OPERATING.TITLE
+msgctxt "BetterRepair.STRINGS.UI.CHORE.OPERATING.TITLE"
+msgid "Operating"
+msgstr "Управляет"
+
+#. BetterRepair.STRINGS.UI.CHORE.OPERATING.TOOLTIP
+msgctxt "BetterRepair.STRINGS.UI.CHORE.OPERATING.TOOLTIP"
+msgid "Duplicants with set Operating errand can do Repair"
+msgstr "Дубликанты могут выполнять ремонт по поручению «Управляет»"
+
+#. BetterRepair.STRINGS.UI.CHORE.TIDYING.TITLE
+msgctxt "BetterRepair.STRINGS.UI.CHORE.TIDYING.TITLE"
+msgid "Tidying"
+msgstr "Прибирается"
+
+#. BetterRepair.STRINGS.UI.CHORE.TIDYING.TOOLTIP
+msgctxt "BetterRepair.STRINGS.UI.CHORE.TIDYING.TOOLTIP"
+msgid "Duplicants with set Tidying errand can do Repair"
+msgstr "Дубликанты могут выполнять ремонт по поручению «Прибирается»"
+
+#. BetterRepair.STRINGS.UI.CHORE.TITLE
+msgctxt "BetterRepair.STRINGS.UI.CHORE.TITLE"
+msgid "Repair Errand Type"
+msgstr "Тип поручения для ремонта"
+
+#. BetterRepair.STRINGS.UI.MULTIPLIER.CONSTRUCTION.TITLE
+msgctxt "BetterRepair.STRINGS.UI.MULTIPLIER.CONSTRUCTION.TITLE"
+msgid "Construction Repair speed bonus (%)"
+msgstr "Бонус к скорости от «Строительство» (%)"
+
+#. BetterRepair.STRINGS.UI.MULTIPLIER.CONSTRUCTION.TOOLTIP
+msgctxt "BetterRepair.STRINGS.UI.MULTIPLIER.CONSTRUCTION.TOOLTIP"
+msgid "Construction (Building) impact on Repair effectiveness"
+msgstr "Влияние характеристики «Строительство» на эффективность ремонта"
+
+#. BetterRepair.STRINGS.UI.MULTIPLIER.MACHINERY.TITLE
+msgctxt "BetterRepair.STRINGS.UI.MULTIPLIER.MACHINERY.TITLE"
+msgid "Machinery Repair speed bonus (%)"
+msgstr "Бонус к скорости от «Техника» (%)"
+
+#. BetterRepair.STRINGS.UI.MULTIPLIER.MACHINERY.TOOLTIP
+msgctxt "BetterRepair.STRINGS.UI.MULTIPLIER.MACHINERY.TOOLTIP"
+msgid "Machinery (Operating) impact on Repair effectiveness"
+msgstr "Влияние характеристики «Техника» на эффективность ремонта"
+
+#. BetterRepair.STRINGS.UI.MULTIPLIER.OVERALL.TITLE
+msgctxt "BetterRepair.STRINGS.UI.MULTIPLIER.OVERALL.TITLE"
+msgid "Overall Repair speed (%)"
+msgstr "Общая скорость (%)"
+
+#. BetterRepair.STRINGS.UI.MULTIPLIER.OVERALL.TOOLTIP
+msgctxt "BetterRepair.STRINGS.UI.MULTIPLIER.OVERALL.TOOLTIP"
+msgid "How quickly Repair will be finished"
+msgstr "Определяет скорость выполнения ремонта"
+
+#. BetterRepair.STRINGS.UI.MULTIPLIER.STRENGTH.TITLE
+msgctxt "BetterRepair.STRINGS.UI.MULTIPLIER.STRENGTH.TITLE"
+msgid "Strength Repair speed bonus (%)"
+msgstr "Бонус к скорости от Силы (%)"
+
+#. BetterRepair.STRINGS.UI.MULTIPLIER.STRENGTH.TOOLTIP
+msgctxt "BetterRepair.STRINGS.UI.MULTIPLIER.STRENGTH.TOOLTIP"
+msgid "Strength impact on Repair effectiveness"
+msgstr "Влияние Силы на эффективность ремонта"
+
+#. BetterRepair.STRINGS.UI.MULTIPLIER.TITLE
+msgctxt "BetterRepair.STRINGS.UI.MULTIPLIER.TITLE"
+msgid "Repair Speed"
+msgstr "Скорость ремонта"
+
+#. BetterRepair.STRINGS.UI.RESTORE_TEMPERATURE.TITLE
+msgctxt "BetterRepair.STRINGS.UI.RESTORE_TEMPERATURE.TITLE"
+msgid "Repair calms temperature"
+msgstr "Снижение температуры ремонтом"
+
+#. BetterRepair.STRINGS.UI.RESTORE_TEMPERATURE.TOOLTIP
+msgctxt "BetterRepair.STRINGS.UI.RESTORE_TEMPERATURE.TOOLTIP"
+msgid "Repair gradually restores buildings default temperature"
+msgstr "Ремонт постепенно восстанавливает стандартную температуру здания"
+
+#. BetterRepair.STRINGS.UI.THRESHOLD.CONDITION.TITLE
+msgctxt "BetterRepair.STRINGS.UI.THRESHOLD.CONDITION.TITLE"
+msgid "Repair threshold (%)"
+msgstr "Порог ремонта (%)"
+
+#. BetterRepair.STRINGS.UI.THRESHOLD.CONDITION.TOOLTIP
+msgctxt "BetterRepair.STRINGS.UI.THRESHOLD.CONDITION.TOOLTIP"
+msgid "Repair errand becomes doable only if building condition drops to this level"
+msgstr "Если состояние здания упадет до указаного уровня, начнется ремонт"
+
+#. BetterRepair.STRINGS.UI.THRESHOLD.TIME.TITLE
+msgctxt "BetterRepair.STRINGS.UI.THRESHOLD.TIME.TITLE"
+msgid "Complete Repair threshold (cycles)"
+msgstr "Порог для полного ремонта (циклов)"
+
+#. BetterRepair.STRINGS.UI.THRESHOLD.TIME.TOOLTIP
+msgctxt "BetterRepair.STRINGS.UI.THRESHOLD.TIME.TOOLTIP"
+msgid "Full building repair will be erranded only if it didn't recieve any damage for this amount of cycles"
+msgstr "Если за указанное количество циклов здание не получило новых повреждений, будет выполнен его полный ремонт"
